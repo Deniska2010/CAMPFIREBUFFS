@@ -1,0 +1,27 @@
+enabled: true
+
+# радіус в блоках
+radius: 3
+
+# як часто перевіряти (20 = 1 сек)
+check_interval_ticks: 20
+
+# скільки тримати ефект (краще 40+ щоб не мерехтіло)
+effect_duration_ticks: 40
+
+# давати баф тільки якщо костер ЗАПАЛЕНИЙ
+require_lit_campfire: true
+
+effects:
+  particles:
+    enabled: true
+    normal_particle: TOTEM
+    soul_particle: SOUL
+    count: 6
+    offset: 0.35
+
+  sound:
+    enabled: true
+    enter_sound: BLOCK_AMETHYST_BLOCK_CHIME
+    volume: 0.7
+    pitch: 1.2

@@ -1,0 +1,9 @@
+name: CampfireBuffs
+version: 1.0
+main: com.example.campfirebuffs.CampfireBuffs
+api-version: 1.21
+
+commands:
+  campfirebuffs:
+    description: Enable / Disable CampfireBuffs
+  
